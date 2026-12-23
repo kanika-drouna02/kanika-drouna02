@@ -15,7 +15,8 @@
 
 ## 🧠 About me
 
-I build full-stack web apps and computer vision tools, and I focus on making them fast and reliable. I'm preparing for internships and systems-focused roles, graduating in 2028.
+CSE undergrad at NIT Patna building systems-level projects, from full-stack web apps to ML and computer vision tools, with a focus on speed and reliability.
+(graduating in 2028)
 
 ## 🛠️ Tech stack
 
@@ -54,9 +55,7 @@ Content-based recommender that suggests the top 5 similar movies, with posters p
   <img src="https://streak-stats.demolab.com?user=kanika-drouna02&theme=tokyonight" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kanika-drouna02/kanika-drouna02/output/github-contribution-grid-snake-dark.svg" />
-</p>
+
 ## 🤝 Let's connect
 
 I'm open to internships, collaborations on systems or ML projects, and good conversations about performance. Reach out by [email](mailto:duskybook02@gmail.com) or open an issue on any of my repos.
