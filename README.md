@@ -46,12 +46,17 @@ Content-based recommender that suggests the top 5 similar movies, with posters p
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=kanika-drouna02&show_icons=true&theme=tokyonight" />
+
+  
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanika-drouna02&layout=compact&theme=tokyonight" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kanika-drouna02&theme=tokyonight" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kanika-drouna02&theme=tokyo-night&hide_border=true" />
+</p>
 ## 🤝 Let's connect
 
 I'm open to internships, collaborations on systems or ML projects, and good conversations about performance. Reach out by [email](mailto:duskybook02@gmail.com) or open an issue on any of my repos.
