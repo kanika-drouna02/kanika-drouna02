@@ -60,3 +60,6 @@ Content-based recommender that suggests the top 5 similar movies, with posters p
 ## 🤝 Let's connect
 
 I'm open to internships, collaborations on systems or ML projects, and good conversations about performance. Reach out by [email](mailto:duskybook02@gmail.com) or open an issue on any of my repos.
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Kanika__Drouna-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Kanika_Drouna)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Baggie-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Baggie)
